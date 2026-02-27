@@ -1,4 +1,7 @@
-@_default: run
+@_default: stop play
 
-run:
-    alda play -f example.alda
+stop:
+    alda stop
+
+play:
+    alda play -f myscore.alda
